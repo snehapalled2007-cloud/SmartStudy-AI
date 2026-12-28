@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 30px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 850px;
+  height: 85vh;
+  min-height: 500px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+.chat-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.chat-header p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background: #f8fafc;
+}
+
+.welcome-message {
+  text-align: center;
+  color: #64748b;
+  margin-top: 100px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  margin-bottom: 0;
+}
+
+.user-message {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+.ai-message {
+  background: #e2e8f0;
+  margin-right: auto;
+}
+
+.loading-message {
+  color: #2563eb;
+  font-style: italic;
+}
+
+.chat-input-form {
+  display: flex;
+  gap: 10px;
+  padding: 18px;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+}
+
+.chat-input-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.chat-input-form input:focus {
+  border-color: #2563eb;
+}
+
+.chat-input-form button {
+  padding: 13px 24px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chat-input-form button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 0;
+  }
+
+  .chat-container {
+    height: 100vh;
+    border-radius: 0;
+  }
+
+  .message {
+    max-width: 95%;
+  }
+}
